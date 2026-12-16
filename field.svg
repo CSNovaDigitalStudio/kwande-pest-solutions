@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 620" fill="none">
+<defs><pattern id="g" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0v26" stroke="#779173" stroke-opacity=".24"/></pattern><radialGradient id="r"><stop stop-color="#304b31"/><stop offset="1" stop-color="#182820"/></radialGradient><linearGradient id="f" x1="0" x2="1"><stop stop-color="#a9ed7c"/><stop offset="1" stop-color="#67b374"/></linearGradient></defs>
+<rect width="650" height="620" fill="url(#r)"/><rect width="650" height="620" fill="url(#g)"/>
+<g stroke="#a2bc91" opacity=".38"><circle cx="325" cy="300" r="224"/><circle cx="325" cy="300" r="255" stroke-dasharray="2 8"/><circle cx="325" cy="300" r="164" stroke-dasharray="4 8"/><path d="M325 27v540M54 300h542"/></g>
+<g stroke="#a1e18b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M116 274 325 108l209 166-19 22L325 149 135 296Z" fill="#263e2b"/><path d="M154 286v176h342V286L325 154 154 286Z" fill="#233629"/><path d="M157 459h338m-340-88h342m-171-221v310m-174-180h347" stroke-opacity=".6"/><path d="M176 382h41v67h-41m51-158h56v50h-56zm153 0h55v50h-55zm-25 107h60v63m39-74h26v49h-26"/><path d="M122 466h406l22 21H100l22-21Z" fill="#1e3127"/></g>
+<path d="M326 229c22 22 57 32 91 36v54c0 58-40 106-91 129-51-23-91-71-91-129v-54c34-4 69-14 91-36Z" fill="#14251a" stroke="#b0ef82" stroke-width="4.4"/>
+<path d="M326 246c18 16 42 24 74 32v41c0 49-28 86-74 109-46-23-74-60-74-109v-41c32-8 56-16 74-32Z" stroke="#a9ed7c" stroke-opacity=".44"/>
+<path d="m287 338 27 27 53-64" stroke="url(#f)" stroke-width="13" stroke-linecap="square" stroke-linejoin="round"/>
+<g fill="#ff8d44"><circle cx="153" cy="370" r="6"/><circle cx="495" cy="285" r="6"/><circle cx="438" cy="459" r="6"/><circle cx="325" cy="108" r="6"/></g>
+<g stroke="#ff8d44" opacity=".7"><circle cx="153" cy="370" r="13"/><circle cx="495" cy="285" r="13"/><circle cx="438" cy="459" r="13"/><circle cx="325" cy="108" r="13"/></g>
+<g fill="#aeea91" font-family="monospace" font-size="12" letter-spacing="2"><text x="30" y="37">KWANDE / FIELD GRID</text><text x="30" y="587">RESIDENTIAL + COMMERCIAL</text></g>
+<path d="M22 68V22h45m561 0h-45m45 0v46M22 552v46h45m561 0h-45m45 0v-46" stroke="#9de181" stroke-width="2" opacity=".55"/>
+</svg>
